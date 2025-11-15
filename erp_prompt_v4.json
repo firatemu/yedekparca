@@ -1,0 +1,116 @@
+{
+    "project": {
+        "name": "ERP/CRM Sistem Tasarım Promptu",
+        "version": "4.0",
+        "description": "Profesyonel ve genişletilmiş sistem gereksinimleri, modüler ERP/CRM mimarisi ve gelişmiş iş akışları için optimize edilmiş prompt seti."
+    },
+    "modules": {
+        "fatura_modulu": {
+            "satin_alma_faturalari": {
+                "ozellikler": [
+                    "Satın alma faturalarının kaydı, güncellenmesi ve silinmesi",
+                    "Tedarikçi seçimi ve tedarikçi bakiyeleriyle otomatik entegrasyon",
+                    "Alım siparişi entegrasyonu",
+                    "Dövizli fatura desteği",
+                    "Fatura ekleri, PDF yükleme ve OCR okuma opsiyonu",
+                    "KDV, stopaj ve masraf kalemleri yönetimi"
+                ]
+            },
+            "satis_faturalari": {
+                "ozellikler": [
+                    "Satış faturalarının oluşturulması",
+                    "Teklif → Sipariş → İrsaliye → Fatura akışına tam uyum",
+                    "Otomatik stok düşümü",
+                    "E-Arşiv ve E-Fatura entegrasyonuna uygun altyapı",
+                    "Çoklu vergi tanımları",
+                    "İndirim, kampanya, iskonto yönetimi"
+                ]
+            }
+        },
+        "tahsilat_odeme_modulu": {
+            "tahsilat": {
+                "odeme_turleri": [
+                    "NAKIT",
+                    "KREDI_KARTI",
+                    "BANKA_HAVALESI",
+                    "CEK",
+                    "SENET"
+                ],
+                "ozellikler": [
+                    "Müşterilerden tahsilat kaydı",
+                    "Cari hesap entegrasyonu",
+                    "Kasa ve banka modülü ile eş zamanlı bakiye güncelleme",
+                    "Pos cihazları ve sanal pos entegrasyonu",
+                    "Çek ve senet tahsilat takibi",
+                    "Gecikmiş tahsilat uyarı sistemi"
+                ]
+            },
+            "odeme": {
+                "odeme_turleri": [
+                    "NAKIT",
+                    "KREDI_KARTI",
+                    "BANKA_HAVALESI",
+                    "CEK",
+                    "SENET"
+                ],
+                "ozellikler": [
+                    "Tedarikçilere ödeme işlemleri",
+                    "Borç kapatma ve açık hesap yönetimi",
+                    "Banka hesap hareketleri ile entegrasyon",
+                    "Planlanmış ödemeler için hatırlatma sistemi",
+                    "Kasadan veya bankadan ödeme desteği"
+                ]
+            }
+        },
+        "kasa_banka_modulu": {
+            "kasalar": {
+                "turler": [
+                    "NAKIT",
+                    "KREDI_KARTI"
+                ],
+                "ozellikler": [
+                    "Kasa giriş-çıkış kayıtları",
+                    "Kredi kartı pos hareketlerinin otomatik işlenmesi",
+                    "Anlık kasa raporlaması"
+                ]
+            },
+            "bankalar": {
+                "ozellikler": [
+                    "Banka hesap yönetimi",
+                    "Havale/EFT takibi",
+                    "Bankadan otomatik ekstre okuma (manuel veya entegrasyon)",
+                    "Banka bakiye güncellemeleri",
+                    "TL ve döviz hesap desteği"
+                ]
+            }
+        }
+    },
+    "workflow": {
+        "satis_sureci": [
+            "Teklif oluştur",
+            "Teklif onayı",
+            "Siparişe dönüştür",
+            "İrsaliye kes",
+            "Fatura oluştur",
+            "Tahsilat yap"
+        ],
+        "satin_alma_sureci": [
+            "Tedarikçi teklifleri topla",
+            "Satın alma siparişi oluştur",
+            "Mal kabul irsaliyesi oluştur",
+            "Fatura işle",
+            "Ödeme yap"
+        ]
+    },
+    "ek_ozellikler": {
+        "genel": [
+            "Rol tabanlı yetkilendirme",
+            "Gelişmiş log ve audit sistemi",
+            "Mobil uygulama uyumu",
+            "API destekli mikroservis entegrasyon altyapısı",
+            "Gerçek zamanlı dashboard ve KPI ekranları",
+            "Çoklu dil desteği",
+            "Tema ve görünüm özelleştirme"
+        ]
+    }
+}

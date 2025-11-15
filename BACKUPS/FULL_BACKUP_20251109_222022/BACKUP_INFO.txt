@@ -1,0 +1,78 @@
+═══════════════════════════════════════════════════════════
+🗄️  YEDEK PARÇA OTOMASYONU - TAM SUNUCU YEDEĞİ
+═══════════════════════════════════════════════════════════
+
+📅 Yedekleme Tarihi: 2025-11-09 22:20:25
+🖥️  Sunucu: server
+💾 İşletim Sistemi: Ubuntu 22.04.5 LTS
+📦 Node Versiyonu: v20.19.5
+🔧 npm Versiyonu: 10.8.2
+
+═══════════════════════════════════════════════════════════
+📦 YEDEK İÇERİĞİ
+═══════════════════════════════════════════════════════════
+
+✅ Veritabanı (PostgreSQL)
+   - database.sql.gz
+
+✅ Backend Kaynak Kodları
+   - backend-source.tar.gz
+   - node_modules hariç
+
+✅ Frontend Kaynak Kodları  
+   - frontend-source.tar.gz
+   - node_modules hariç
+
+✅ Yapılandırma Dosyaları
+   - .env dosyaları
+   - Nginx yapılandırması
+   - PM2 ecosystem
+   - Tüm scriptler
+
+✅ SSL Sertifikaları
+   - Let's Encrypt sertifikaları (varsa)
+
+✅ Sistem Bilgileri
+   - PM2 durumu
+   - Servis durumları
+   - Crontab
+   - Kurulu paketler listesi
+
+═══════════════════════════════════════════════════════════
+🔧 GERİ YÜKLEME TALİMATLARI
+═══════════════════════════════════════════════════════════
+
+1. Veritabanını Geri Yükle:
+   gunzip -c database.sql.gz | psql -U yedekparca_user -d yedekparca
+
+2. Backend'i Geri Yükle:
+   tar -xzf backend-source.tar.gz -C /var/yedekparca/server/
+   cd /var/yedekparca/server
+   npm install
+   npm run build
+
+3. Frontend'i Geri Yükle:
+   tar -xzf frontend-source.tar.gz -C /var/yedekparca/client/
+   cd /var/yedekparca/client
+   npm install
+   npm run build
+
+4. Yapılandırmaları Geri Yükle:
+   cp config/server.env /var/yedekparca/server/.env
+   cp config/client.env.local /var/yedekparca/client/.env.local
+   sudo cp config/nginx-stnoto /etc/nginx/sites-available/stnoto
+   sudo nginx -t && sudo systemctl reload nginx
+
+5. SSL Sertifikalarını Geri Yükle (varsa):
+   sudo tar -xzf letsencrypt-backup.tar.gz -C /etc/
+
+6. Servisleri Başlat:
+   pm2 restart all
+
+═══════════════════════════════════════════════════════════
+📞 DESTEK
+═══════════════════════════════════════════════════════════
+
+Yedek Tarihi: 20251109_222022
+Yedek Konumu: /var/yedekparca/BACKUPS/FULL_BACKUP_20251109_222022
+

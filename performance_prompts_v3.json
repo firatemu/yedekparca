@@ -1,0 +1,87 @@
+{
+    "packageName": "SaaS Performance Optimization Prompt Pack",
+    "version": "3.0",
+    "language": "English",
+    "description": "Modular, production‑grade prompt library for optimizing full‑stack SaaS systems built with Next.js, React, NestJS, Prisma, PostgreSQL, and PM2/Nginx.",
+    "modules": [
+        {
+            "module": "Next.js Optimization",
+            "category": "Frontend / SSR / Rendering",
+            "prompts": [
+                {
+                    "id": "next_profiler_001",
+                    "title": "Full Next.js Performance Profiling",
+                    "prompt": "Analyze the given Next.js 16 project and generate a complete performance profile. Focus on SSR/CSR balance, React Server Components optimization, bundle size reduction, initial render time, and routing performance.\n\n### Required Output\n1. Route-by-route performance breakdown\n2. RSC usage audit and optimizations\n3. List of components suitable for lazy-loading\n4. Bundle analyzer–based recommendations\n5. Hydration bottleneck identification\n6. Code examples with optimized alternatives",
+                    "example_input": "Here is my project structure + lighthouse + next build stats...",
+                    "example_output": "Route '/dashboard' has 3 blocking SSR queries. Replace XYZ with lazy component..."
+                },
+                {
+                    "id": "next_coldstart_002",
+                    "title": "Next.js Cold Start Reduction Strategy",
+                    "prompt": "Cold start time is high. Analyze server configuration (Node/PM2 server, RSC rendering, dynamic imports, Prisma queries during SSR) and propose a multi‑layer solution to reduce cold start time.",
+                    "example_input": "Cold start takes 4–6 seconds on first request. Here is pm2 config + server logs...",
+                    "example_output": "Cold start caused by synchronous imports of {mui}. Convert to dynamic imports..."
+                }
+            ]
+        },
+        {
+            "module": "React Frontend Optimization",
+            "category": "Rendering / State / UI Load",
+            "prompts": [
+                {
+                    "id": "react_rerender_011",
+                    "title": "React Render & Re‑Render Analysis",
+                    "prompt": "Profile React 19 rendering behavior. Identify unnecessary re‑renders, heavy component loads, Zustand store misuse, MUI DataGrid heavy rendering, and React Query conflicts.",
+                    "example_input": "Here is profiler JSON + key components (CustomerTable.tsx)...",
+                    "example_output": "CustomerTable re-renders 12× due to Zustand selector incorrectly configured..."
+                }
+            ]
+        },
+        {
+            "module": "NestJS & Prisma Optimization",
+            "category": "Backend / API Latency / Query Tuning",
+            "prompts": [
+                {
+                    "id": "nest_prisma_perf_021",
+                    "title": "NestJS + Prisma Performance Analyzer",
+                    "prompt": "Deeply analyze NestJS 11 + Prisma 6 backend for latency, query overhead, N+1 issues, DTO validation cost, and propose a caching layer (Redis or in-memory).",
+                    "example_input": "Here are slow endpoints + prisma query logs + DTO files...",
+                    "example_output": "N+1 issue in GET /orders. Use include + select or prefetch pattern..."
+                }
+            ]
+        },
+        {
+            "module": "PostgreSQL & Multi-Tenant Architecture",
+            "category": "Database",
+            "prompts": [
+                {
+                    "id": "pg_tenant_031",
+                    "title": "PostgreSQL Multi-Tenant Strategy & Performance Tuning",
+                    "prompt": "Compare database-per-tenant vs schema-per-tenant vs shared-table architecture. Generate performance profiles, index recommendations, connection pooling setup, and migration strategy.",
+                    "example_input": "Current setup: 10 tenants, separate schemas. Query logs included...",
+                    "example_output": "Schema-per-tenant is optimal until 150 tenants. Recommended index for table invoice..."
+                }
+            ]
+        },
+        {
+            "module": "DevOps / Scaling / PM2 / Nginx",
+            "category": "Infrastructure",
+            "prompts": [
+                {
+                    "id": "pm2_nginx_041",
+                    "title": "PM2 + Nginx Production Tuning Blueprint",
+                    "prompt": "Optimize PM2 cluster mode, number of instances, reverse proxy configuration, caching strategy, Brotli/Gzip policies, keep-alive tuning, and Next.js static caching headers.",
+                    "example_input": "nginx.conf + pm2 ecosystem.config.js",
+                    "example_output": "Set `pm2 start app --instances=max` for auto scaling across 4 vCPUs..."
+                },
+                {
+                    "id": "infra_capacity_042",
+                    "title": "SaaS Capacity Planning (10 → 100 Users)",
+                    "prompt": "Provide workload estimation for CPU, RAM, IOPS, Prisma concurrency, PostgreSQL memory, API throughput, and recommended hosting locations.",
+                    "example_input": "Current load: ~10 active users, goal: 100 users. Server: 4vCPU/16GB.",
+                    "example_output": "Expected API throughput: ~450 req/min on 4vCPU Node environment..."
+                }
+            ]
+        }
+    ]
+}

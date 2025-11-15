@@ -1,0 +1,17 @@
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/lib/systemd/system/nginx.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2025-11-05 12:24:37 +03; 4 days ago
+       Docs: man:nginx(8)
+   Main PID: 1043 (nginx)
+      Tasks: 5 (limit: 4557)
+     Memory: 7.9M
+        CPU: 1min 15.499s
+     CGroup: /system.slice/nginx.service
+             ├─1043 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─1044 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+             ├─1045 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+             ├─1046 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+             └─1047 "nginx: worker process" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+
+Nov 05 12:24:35 server systemd[1]: Starting A high performance web server and a reverse proxy server...
+Nov 05 12:24:37 server systemd[1]: Started A high performance web server and a reverse proxy server.

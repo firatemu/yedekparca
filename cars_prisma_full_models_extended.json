@@ -1,0 +1,2702 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Yaris",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Auris",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Toyota",
+    "model": "RAV4",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Hilux",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Prius",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Avensis",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Toyota",
+    "model": "C-HR",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Aygo",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Supra",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Verso",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Proace",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Highlander",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Toyota",
+    "model": "GR Yaris",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Tacoma",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Sequoia",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Honda",
+    "model": "Civic",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "Accord",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "Jazz",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "CR-V",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "HR-V",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "City",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Honda",
+    "model": "Insight",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "Pilot",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Honda",
+    "model": "Odyssey",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "CR-Z",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Honda",
+    "model": "Fit",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Honda",
+    "model": "Freed",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Honda",
+    "model": "Ridgeline",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "Crosstour",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Honda",
+    "model": "E",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Honda",
+    "model": "ZR-V",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Honda",
+    "model": "Stepwgn",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Honda",
+    "model": "BR-V",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "1 Series",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BMW",
+    "model": "2 Series",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BMW",
+    "model": "3 Series",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BMW",
+    "model": "4 Series",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "5 Series",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BMW",
+    "model": "7 Series",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BMW",
+    "model": "X1",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BMW",
+    "model": "X2",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "X3",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BMW",
+    "model": "X4",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BMW",
+    "model": "X6",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "X7",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BMW",
+    "model": "i3",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "i4",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "iX3",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "iX",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BMW",
+    "model": "M3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "A-Class",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "B-Class",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "C-Class",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "E-Class",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "S-Class",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "CLA",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLA",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLC",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLE",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLS",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLB",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "EQC",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "EQA",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "EQB",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "EQE",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "EQS",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "G-Class",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "SL",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Jetta",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "T-Roc",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Touran",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Arteon",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Touareg",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "ID.4",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "ID.3",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Up!",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Sharan",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Caddy",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Transporter",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Scirocco",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Beetle",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Passat Variant",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Ford",
+    "model": "Focus",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "Fiesta",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Ford",
+    "model": "Mondeo",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Ford",
+    "model": "Kuga",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "Puma",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "Ranger",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Ford",
+    "model": "Transit Custom",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Ford",
+    "model": "Explorer",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Ford",
+    "model": "Mustang",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "EcoSport",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Ford",
+    "model": "Edge",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Ford",
+    "model": "Galaxy",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Ford",
+    "model": "S-Max",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "Bronco",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Ford",
+    "model": "Maverick",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Ford",
+    "model": "Escape",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Ford",
+    "model": "F-150",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Ford",
+    "model": "Courier",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "A1",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Audi",
+    "model": "A3",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Audi",
+    "model": "A4",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Audi",
+    "model": "A5",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Audi",
+    "model": "A7",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Audi",
+    "model": "A8",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q2",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q3",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q5",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q7",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q8",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "TT",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Audi",
+    "model": "R8",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Audi",
+    "model": "e-tron",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q4 e-tron",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Audi",
+    "model": "RS4",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Audi",
+    "model": "S3",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "i10",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "i20",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "i30",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Sonata",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Kona",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Accent",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Ioniq 5",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Ioniq",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Bayon",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Palisade",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Venue",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Staria",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Getz",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Nexo",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "Rio",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Kia",
+    "model": "Ceed",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Kia",
+    "model": "Cerato",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Kia",
+    "model": "Sportage",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "Sorento",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Kia",
+    "model": "Stonic",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Kia",
+    "model": "Picanto",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Kia",
+    "model": "Niro",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Kia",
+    "model": "Seltos",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Kia",
+    "model": "EV6",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "K5",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Kia",
+    "model": "Optima",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "Carnival",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Kia",
+    "model": "Telluride",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Kia",
+    "model": "Soul",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Kia",
+    "model": "Carens",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "EV9",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Kia",
+    "model": "XCeed",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "106",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "107",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "108",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "206",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "207",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "208",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "301",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "307",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "308",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "408",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "508",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "2008",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "3008",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "5008",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "RCZ",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "Partner",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "Rifter",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Peugeot",
+    "model": "607",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Renault",
+    "model": "Clio",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Renault",
+    "model": "Megane",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Renault",
+    "model": "Talisman",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Renault",
+    "model": "Captur",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Renault",
+    "model": "Kadjar",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Renault",
+    "model": "Koleos",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Renault",
+    "model": "Symbol",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Renault",
+    "model": "Austral",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Renault",
+    "model": "Scenic",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Renault",
+    "model": "Fluence",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Renault",
+    "model": "Laguna",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Renault",
+    "model": "Espace",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Renault",
+    "model": "Arkana",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Renault",
+    "model": "Duster",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Renault",
+    "model": "Twingo",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Renault",
+    "model": "Zoe",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Renault",
+    "model": "Trafic",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Renault",
+    "model": "Latitude",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Egea",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Panda",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Fiat",
+    "model": "500",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Fiat",
+    "model": "500X",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Fiat",
+    "model": "500L",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Punto",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Linea",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Doblo",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Fiorino",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Tipo",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Tipo SW",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Bravo",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Brava",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Sedici",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Uno",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Marea",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Croma",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Fiat",
+    "model": "Idea",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "S40",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volvo",
+    "model": "S60",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volvo",
+    "model": "S80",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volvo",
+    "model": "S90",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "V40",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volvo",
+    "model": "V60",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volvo",
+    "model": "V90",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volvo",
+    "model": "XC40",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "XC60",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volvo",
+    "model": "XC90",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volvo",
+    "model": "C40",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "EX30",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "EX90",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "V60 Cross Country",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Volvo",
+    "model": "XC70",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Volvo",
+    "model": "850",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Volvo",
+    "model": "940",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Volvo",
+    "model": "240",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XE",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XF",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XJ",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "F-Pace",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "E-Pace",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "I-Pace",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "F-Type",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "S-Type",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "X-Type",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XK",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XJS",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "Mark 2",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XK8",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XKR",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "D-Type",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "E-Type",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XJ6",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Jaguar",
+    "model": "XF Sportbrake",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover Sport",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover Evoque",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover Velar",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Discovery",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Discovery Sport",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Defender",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Freelander",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Discovery 4",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover Classic",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Series I",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Series II",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Series III",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "LR2",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "LR3",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "LR4",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Range Rover P38A",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Land Rover",
+    "model": "Defender 110",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Mazda2",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Mazda3",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Mazda6",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-30",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-5",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-9",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mazda",
+    "model": "MX-5",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mazda",
+    "model": "RX-8",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-60",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-8",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-50",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mazda",
+    "model": "RX-7",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Mazda5",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Mazda",
+    "model": "BT-50",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Mazda",
+    "model": "MPV",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Bongo",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Mazda",
+    "model": "Demio",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Ibiza",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Leon",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Arona",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Ateca",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Tarraco",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Toledo",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Altea",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Mii",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Exeo",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Cordoba",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Alhambra",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Inca",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Arosa",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Malaga",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Fura",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Ronda",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "SEAT",
+    "model": "Marbella",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "SEAT",
+    "model": "127",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Favorit",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Felicia",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Fabia",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Octavia",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Superb",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Scala",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Kamiq",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Karoq",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Kodiaq",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Rapid",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Roomster",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Citigo",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Enyaq",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Yeti",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Praktik",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Skoda",
+    "model": "Forman",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Skoda",
+    "model": "105",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Skoda",
+    "model": "120",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Lada",
+    "model": "Vesta",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Lada",
+    "model": "Granta",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Lada",
+    "model": "Niva Travel",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Lada",
+    "model": "Niva Legend",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Lada",
+    "model": "XRAY",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Lada",
+    "model": "Kalina",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Lada",
+    "model": "Priora",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Lada",
+    "model": "Largus",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Lada",
+    "model": "Samara",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Lada",
+    "model": "2107",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Lada",
+    "model": "2105",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Lada",
+    "model": "2104",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Lada",
+    "model": "Oka",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Lada",
+    "model": "Vesta SW",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Lada",
+    "model": "Vesta Cross",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Lada",
+    "model": "Niva Urban",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Lada",
+    "model": "Riva",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Lada",
+    "model": "110",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X V1",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X V2",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X V2 AWD",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X V3 LR",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F V1",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F V2",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F LR AWD",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F V3",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X LR",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F LR",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T8X",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Togg",
+    "model": "T8F",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Togg",
+    "model": "T11X",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Togg",
+    "model": "T11F",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Togg",
+    "model": "T12X",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Togg",
+    "model": "T12F",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10X City",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Togg",
+    "model": "T10F City",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Tata",
+    "model": "Nexon",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Tata",
+    "model": "Harrier",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Tata",
+    "model": "Safari",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Tata",
+    "model": "Tiago",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Tata",
+    "model": "Tigor",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Tata",
+    "model": "Altroz",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Tata",
+    "model": "Punch",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Tata",
+    "model": "Zest",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Tata",
+    "model": "Nano",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Tata",
+    "model": "Hexa",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Tata",
+    "model": "Bolt",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Tata",
+    "model": "Indica",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Tata",
+    "model": "Indigo",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Tata",
+    "model": "Sumo",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Tata",
+    "model": "Aria",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Tata",
+    "model": "Storme",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Tata",
+    "model": "Sierra",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Tata",
+    "model": "Vectra",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BYD",
+    "model": "Atto 3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Han",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Tang",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Seal",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Dolphin",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Song Plus",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Qin Plus",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BYD",
+    "model": "Yuan Pro",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BYD",
+    "model": "e6",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BYD",
+    "model": "Seagull",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Song",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BYD",
+    "model": "Frigate 07",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BYD",
+    "model": "Destroyer 05",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BYD",
+    "model": "Song L",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "BYD",
+    "model": "Sea Lion",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "BYD",
+    "model": "Song Pro",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "BYD",
+    "model": "e5",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "BYD",
+    "model": "E2",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 2",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 3",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 4",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 5",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 7",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 8",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Chery",
+    "model": "Tiggo 9",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Chery",
+    "model": "Arrizo 3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Chery",
+    "model": "Arrizo 5",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Chery",
+    "model": "Arrizo 6",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Chery",
+    "model": "Arrizo 7",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Chery",
+    "model": "Arrizo 8",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Chery",
+    "model": "Omoda 5",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Chery",
+    "model": "QQ",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "Chery",
+    "model": "QQ Ice Cream",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Chery",
+    "model": "E5",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Chery",
+    "model": "Fulwin 2",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Chery",
+    "model": "A3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "MG",
+    "model": "ZS",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "MG",
+    "model": "HS",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "MG 5",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "MG",
+    "model": "MG 6",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "MG",
+    "model": "MG 3",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "MG",
+    "model": "Hector",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "Gloster",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "MG",
+    "model": "MG One",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "MG",
+    "model": "Marvel R",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "MG4",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "ZS EV",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "GS",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Dizel"
+  },
+  {
+    "brand": "MG",
+    "model": "RX5",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "MG",
+    "model": "MG7",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "MG Cyberster",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "MG",
+    "model": "EZS",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "MG5 EV",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "MG",
+    "model": "Extender",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Standard Range",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Long Range",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Pro",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 AWD",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 City",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 Standard",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 Long Range",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 Pro",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 AWD",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 City",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "SKW-VAN",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Hibrit"
+  },
+  {
+    "brand": "Skywell",
+    "model": "SKW-BUS",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Max",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE12",
+    "engine_capacity": "1.4L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET7",
+    "engine_capacity": "1.6L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Touring",
+    "engine_capacity": "2.0L",
+    "fuel_type": "Elektrik"
+  },
+  {
+    "brand": "Skywell",
+    "model": "BE11 Touring",
+    "engine_capacity": "2.5L",
+    "fuel_type": "Benzin"
+  },
+  {
+    "brand": "Skywell",
+    "model": "ET5 Plus",
+    "engine_capacity": "3.0L",
+    "fuel_type": "Dizel"
+  }
+]

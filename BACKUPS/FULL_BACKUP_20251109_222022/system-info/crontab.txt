@@ -1,0 +1,4 @@
+# Yedek Parça Otomasyonu - Günlük Veritabanı Yedeği (Her gece saat 02:00)
+0 2 * * * /var/yedekparca/scripts/backup-database.sh
+# Sistem Sağlık Kontrolü (Her 5 dakikada bir)
+*/5 * * * * /var/yedekparca/scripts/health-check.sh
